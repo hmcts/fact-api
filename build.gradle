@@ -1,6 +1,6 @@
 buildscript {
   ext {
-    flywayVersion = '13.10.3'
+    flywayVersion = '13.13.0'
     postgresqlVersion = '42.7.15'
   }
   dependencies {
